@@ -1,5 +1,8 @@
 # Changelog
 
+**November 18th, 2014**
+- Bump Iron Router to 1.0.1
+
 **November 1st, 2014**
 - Bump Iron Router to 1.0.0.
 - Fix inconsistencies with old version of Iron Router.
