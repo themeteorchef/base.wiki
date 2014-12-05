@@ -1,6 +1,15 @@
 # Changelog
 
 **December 5th, 2014**
+- Convert to JavaScript
+  - Update README.md to reference switch to JavaScript.
+  - Remove CoffeeScript package.
+  - Convert all `.coffee` files to `.js`.
+  - Swap out all CoffeeScript code for JavaScript code.
+- Update file flagging style to be more consistent.
+- Stylistic improvements to README.md.
+- Correct file tree in README.md.
+- Ensure that versions referenced for packages are correct.
 - Bump Iron Router and dependencies to 1.0.3.
 
 **November 18th, 2014**
