@@ -1,5 +1,8 @@
 # Changelog
 
+**December 5th, 2014**
+- Bump Iron Router and dependencies to 1.0.3
+
 **November 18th, 2014**
 - Bump Iron Router to 1.0.1
 
