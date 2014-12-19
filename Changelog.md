@@ -1,5 +1,11 @@
 # Changelog
 
+**December 19th, 2014**
+- Bump Meteor to 1.0.2.
+
+**December 10th, 2014**
+- Bump Meteor to 1.0.1.
+
 **December 5th, 2014**
 - Convert to JavaScript
   - Update README.md to reference switch to JavaScript.
