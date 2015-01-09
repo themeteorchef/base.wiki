@@ -1,5 +1,8 @@
 # Changelog
 
+**Janaury 8th, 2015**
+- Bump Meteor to 1.0.2.1. 
+
 **December 19th, 2014**
 - Swap `pinglamb:bootstrap3` package for official `twbs:bootstrap` package.
 - Bump Meteor to 1.0.2.
