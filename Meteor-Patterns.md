@@ -16,8 +16,9 @@ The following is designed as a reference for beginners. The goal of this referen
    4. Server
    5. Filters
 6. Templates
-7. Methods
-8. Configuration
+7. Controllers
+8. Methods
+9. Configuration
    1. Client
    2. Server
    3. Global
@@ -33,8 +34,9 @@ The following is designed as a reference for beginners. The goal of this referen
 #### 5.4 Server
 #### 5.5 Filters
 ### 6. Templates
-### 7. Methods
-### 8. Configuration
-#### 8.1 Client
-#### 8.2 Server
-#### 8.3 Global
+### 7. Controllers
+### 9. Methods
+### 9. Configuration
+#### 9.1 Client
+#### 9.2 Server
+#### 9.3 Global
