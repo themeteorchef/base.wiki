@@ -1,6 +1,8 @@
 # Changelog
 
 **Janaury 8th, 2015**
+- Add allow/deny rules for `Meteor.users` collection to prevent client side operations.
+- Update example collection allow/deny rules to prevent client side operations.
 - Bump Meteor to 1.0.2.1. 
 
 **December 19th, 2014**
