@@ -19,9 +19,6 @@ The following is designed as a reference for beginners. The goal of this referen
 7. Controllers
 8. Methods
 9. Configuration
-   1. Client
-   2. Server
-   3. Global
 
 ### 1. File Structure
 ### 2. Defining Collections
@@ -37,6 +34,55 @@ The following is designed as a reference for beginners. The goal of this referen
 ### 7. Controllers
 ### 9. Methods
 ### 9. Configuration
-#### 9.1 Client
-#### 9.2 Server
-#### 9.3 Global
+As your application grows in size, it's likely that you'll need to include certain configuration items like API keys, connection strings, and other information that's used to "configure" your application. Luckily for us, Meteor includes a simple settings API for doing exactly this. 
+
+Accessible via the `Meteor.settings` method in your app, this function serves as an easy way to provide configuration to your Meteor app on startup. Two steps are required to get it working:
+
+1. Create a file called `settings.json` in the root of your project. This file will contain the various configuration data for your application.
+2. When starting Meteor, make sure to use the `--settings` flag, passing the location of your `settings.json` file to Meteor, e.g. `meteor --settings settings.json`. 
+
+After your server starts up, anything that you've defined in `settings.json` will be accessible via `Meteor.settings`. By default, Meteor only exposes what you include in your `settings.json` file on the _server_. This is good because it ensures you won't expose private or sensitive information in your application accidentally. If you _do_ want to expose certain information to the client-side of your application as well (e.g. a public API token), you can do so by nesting settings that you'd like to be public in a `public: {}` object in `settings.json`.
+ 
+Let's take a look at an example `settings.json` file, including settings for both the client _and_ server:
+
+```
+{
+ "public": {
+   "stripe": {
+     "publicKey": "abcdefg1234567"
+   }
+ },
+ "private": {
+   "stripe": {
+     "privateKey": "1234567abcedfg"
+   }
+ }
+}
+```
+
+In this example, we've created two objects with in our main `settings.json` object: `public` and `private`. Here, only the `public` object is necessary. Again, anything that's _not_ wrapped in the `public` object is automatically limited to the server. Here, we simply separate our various information into `public` and `private` objects for organization sake.
+
+After starting our application using `meteor --settings settings.json`, we can now access the above information in our app. On the client, we can see our public configuration using `Meteor.settings.public` and on the server, we can see our private configuration using `Meteor.settings.private`. Expanding on our example, if I wanted to make use of our private key in a method, I would do something like the following:
+
+```
+// In /server/stripe.js
+
+var config = Meteor.settings.private.stripe;
+var Stripe = StripeAPI(config.privateKey);
+
+Meteor.methods({
+ chargeCard: function(token){
+   Stripe.charges.create({
+    amount: 400,
+    currency: "usd",
+    card: token,
+    description: "Charge for test@example.com"
+   }, function(err, charge) {
+    // Handle errors and success state here.
+   });
+ }
+});
+```
+
+#### How do I use settings.json in production?
+Getting access to `settings.json` in production is done by setting an environment variable called `METEOR_SETTINGS`.
