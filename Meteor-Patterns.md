@@ -1,4 +1,3 @@
-### Meteor Patterns
 ````
 Updated: January 13th, 2015
 ```
