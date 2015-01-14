@@ -1,5 +1,3 @@
-# Changelog
-
 **January 13th, 2015**
 - Add settings.json file.
 - Update README.md to reference settings.json.
