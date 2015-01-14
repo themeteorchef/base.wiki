@@ -1,5 +1,9 @@
 # Changelog
 
+**January 13th, 2015**
+- Add settings.json file.
+- Update README.md to reference settings.json.
+
 **Janaury 8th, 2015**
 - Add allow/deny rules for `Meteor.users` collection to prevent client side operations.
 - Update example collection allow/deny rules to prevent client side operations.
