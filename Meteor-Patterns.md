@@ -60,7 +60,7 @@ Let's take a look at an example `settings.json` file, including settings for bot
 }
 ```
 
-In this example, we've created two objects with in our main `settings.json` object: `public` and `private`. Here, only the `public` object is necessary. Again, anything that's _not_ wrapped in the `public` object is automatically limited to the server. Here, we simply separate our various information into `public` and `private` objects for organization sake.
+In this example, we've created two objects within our main `settings.json` object: `public` and `private`. Here, only the `public` object is necessary. Again, anything that's _not_ wrapped in the `public` object is automatically limited to the server. Here, we simply separate our various information into `public` and `private` objects for organization sake.
 
 After starting our application using `meteor --settings settings.json`, we can now access the above information in our app. On the client, we can see our public configuration using `Meteor.settings.public` and on the server, we can see our private configuration using `Meteor.settings.private`. Expanding on our example, if I wanted to make use of our private key in a method, I would do something like the following:
 
