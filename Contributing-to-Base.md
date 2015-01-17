@@ -21,6 +21,7 @@ The #1 way you can help to contribute to Base is to open issues when you bump in
 2. Make sure to write your code in `JavaScript`. Base used to be written in CoffeeScript but was ported to make it more accessible for the community.
 3. Try not to add any CSS, save for funky margin/padding snags. If you _do_ need to add CSS, you're welcome to use Sass (scss syntax). If you're adding a bunch of CSS, make sure to break it off into a Sass partial (i.e. `_file-name.scss`) with a name similar to where it's being applied (e.g. the login template has a `_login.scss` file).
 4. Take a look at [Git Extras](https://github.com/tj/git-extras) and try to make use of their `feature`, `refactor`, and `bug` patterns. If you're not feeling it, at the very least, name your branches like so: `<type>/descriptive_name_#00`. For example, when refactoring some code for the login page you might create a branch called `refactor/improve_login_flow_#15`.
+5. When you're ready [create a new pull request](https://github.com/themeteorchef/base/pulls). I try to be fairly responsive to PR's, issues, and questions, but sometimes I fall behind. If you're eager to get your PR looked at, send me a tweet with a link to your PR that says "BRO, do you even GitHub?!" I'm not kidding. It's embarrassing on purpose. Do it or be ignored at your own peril!
 
 #### Asking Questions
 Yes! I love questions. If you're not sure about something, really anything, feel free to send an email to [help@themeteorchef.com](mailto:help@themeteorchef.com) and I'll see what I can do :)  
