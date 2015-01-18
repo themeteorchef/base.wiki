@@ -74,6 +74,7 @@ The `/client` directory is used to store client-side code. This is used instead 
 Controllers are the JavaScript code that's paired with each of your templates that live in the `/client/views` directory. Ideally, controllers are further split into two directories: `authenticated` and `public`. Controllers for templates that require a logged in user are stored in the `authenticated` directory, while public-facing templates that _do not_ require a logged in user are stored in the `public` directory. **One file per template is recommended**. A controller is generally made up of a `created` callback, a `rendered` callback, template `helpers`, and an `events` map.
 
 ##### /client/helpers
+Helpers are JavaScript code that help you do other things. By default, the only file in this folder is `helpers-ui.js` where we store [UI helper](https://github.com/meteor/meteor/wiki/Using-Blaze#handlebars-namespace-deprecated) definitions. It's also recommended to store client-only helper functions (e.g. a file with JavaScript functions for transforming text).
 
 ##### /client/includes
 ##### /client/layouts
