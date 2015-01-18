@@ -25,10 +25,42 @@ While Meteor is incredibly flexible, it's important to adopt a sensible file str
 ```
 /client
 --- /controllers
+------ /authenticated
+------ /public
+--- /helpers
+------ helpers-ui.js
+--- /includes
+------ _header.html
+------ _footer.html
+--- /layouts
+------ layout-default.html
 --- /routes
+------ /hooks.js
+------ /routes-authenticated.js
+------ /routes-public.js
+--- /stylesheets
+--- /views
+------ /authenticated
+------ /public
 /collections
+--- collectionName.js
 /server
+--- /email
+------ /templates
+--- /methods
+------ /insert
+--------- collectionName.js
+------ /read
+--------- collectionName.js
+------ /remove
+--------- collectionName.js
+------ /update
+--------- collectionName.js
+------ stripe.js
+--- /publications
+------ collectionName.js
 /public
+--- /images
 /private
 ```
 ### 2. Defining Collections
