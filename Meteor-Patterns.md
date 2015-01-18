@@ -63,6 +63,27 @@ While Meteor is incredibly flexible, it's important to adopt a sensible file str
 --- /images
 /private
 ```
+
+#### /client
+
+The `/client` directory is used to store client-side code. This is used instead of using `Meteor.isClient` in `if` statements. Any files in this directory will be exposed to the client.
+
+---
+
+##### /client/controllers
+Controllers are the JavaScript code that's paired with each of your templates that live in the `/client/views` directory. Ideally, controllers are further split into two directories: `authenticated` and `public`. Controllers for templates that require a logged in user are stored in the `authenticated` directory, while public-facing templates that _do not_ require a logged in user are stored in the `public` directory. **One file per template is recommended**. A controller is generally made up of a `created` callback, a `rendered` callback, template `helpers`, and an `events` map.
+
+##### /client/helpers
+
+##### /client/includes
+##### /client/layouts
+##### /client/routes
+##### /client/stylesheets
+##### /client/views
+---
+#### /server
+---
+
 ### 2. Defining Collections
 ### 3. Allow/Deny Rules
 ### 4. Publications & Subscriptions
