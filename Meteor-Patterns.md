@@ -1,5 +1,5 @@
 ````
-Updated: January 13th, 2015
+Updated: January 16th, 2015 (Currently Incomplete)
 ```
 
 The following is designed as a reference for beginners. The goal of this reference is to showcase patterns for common features in Meteor applications. Keep in mind: **these patterns are _not_ the only way to implement these features**. Rather, these are the patterns that we've used in our own applications that we've found helpful.
