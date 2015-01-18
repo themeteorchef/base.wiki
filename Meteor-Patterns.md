@@ -19,7 +19,18 @@ The following is designed as a reference for beginners. The goal of this referen
 8. Methods
 9. Configuration
 
-### 1. File Structure
+### 1. File Structure (In Progress, ignore for now)
+While Meteor is incredibly flexible, it's important to adopt a sensible file structure in all of your projects. Below is a recommended file structure, along with a few explanations as to _why_ we find that file structure to be handy. Adopt it in your own projects and fork it to your liking!
+
+```
+/client
+--- /controllers
+--- /routes
+/collections
+/server
+/public
+/private
+```
 ### 2. Defining Collections
 ### 3. Allow/Deny Rules
 ### 4. Publications & Subscriptions
