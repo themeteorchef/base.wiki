@@ -77,8 +77,14 @@ Controllers are the JavaScript code that's paired with each of your templates th
 Helpers are JavaScript code that help you do other things. By default, the only file in this folder is `helpers-ui.js` where we store [UI helper](https://github.com/meteor/meteor/wiki/Using-Blaze#handlebars-namespace-deprecated) definitions. It's also recommended to store client-only helper functions (e.g. a file with JavaScript functions for transforming text).
 
 ##### /client/includes
+Includes are HTML templates that are meant to be _included_ globally: headers, footers, and any other templates that appear throughout the entire application. While not entirely necessary, it helps to prefix include templates with an underscore to denote their partial nature (e.g. `_header.html`).
+
 ##### /client/layouts
+Layouts are HTML templates that are [meant for use with the `iron:router` package](https://github.com/EventedMind/iron-router/blob/devel/Guide.md#layouts). Layouts are templates that dictate a given structure for a single section of your application or for the entire application.
+
 ##### /client/routes
+Routes are JavaScript files that define `iron:router` route's for your application. Ideally, routes are broken up into two files: `routes-authenticated.js` and `routes-public.js`. The authenticated file is meant for routes that are only accessible when a user is logged in, while the public file is meant for routes that are accessible when a user is logged out. Additionally, a third file used for controlling which routes are accessible based on various conditions can be stored in `hooks.js`. [Hooks](https://github.com/EventedMind/iron-router/blob/devel/Guide.md#hooks) are functions bound to groups of routes that can decide whether or not a route is accessible.
+ 
 ##### /client/stylesheets
 ##### /client/views
 ---
