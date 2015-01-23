@@ -1,3 +1,7 @@
+**January 22nd, 2015**
+- Bump Meteor to 1.0.3.1.
+- Update README.md to reflect update to 1.0.3.1.
+
 **January 16th, 2015**
 - Update README to reflect latest changes in 2.6.0.
 - Add loading template.
