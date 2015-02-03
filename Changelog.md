@@ -1,3 +1,8 @@
+**February 3rd, 2015**
+- Add [`themeteorchef:bert`](https://atmospherejs.com/themeteorchef/bert) to help us with alerts.
+- Update `/client/layouts/layout-default.html` to include bertAlert template.
+- Update all client-side controllers to use Bert for error and success messages.
+
 **January 22nd, 2015**
 - Bump Meteor to 1.0.3.1.
 - Update README.md to reflect update to 1.0.3.1.
