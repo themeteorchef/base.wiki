@@ -1,5 +1,5 @@
 ````
-Updated: January 16th, 2015 (Currently Incomplete)
+Updated: February 16th, 2015 (Currently Incomplete)
 ```
 
 The following is designed as a reference for beginners. The goal of this reference is to showcase patterns for common features in Meteor applications. Keep in mind: **these patterns are _not_ the only way to implement these features**. Rather, these are the patterns that we've used in our own applications that we've found helpful.
@@ -155,4 +155,4 @@ Meteor.methods({
 ```
 
 #### How do I use settings.json in production?
-Getting access to `settings.json` in production is done by setting an environment variable called `METEOR_SETTINGS`.
+Getting access to `settings.json` in production is done by setting an environment variable called `METEOR_SETTINGS`. If you're using Modulus, you can run the command `modulus env set METEOR_SETTINGS "$(cat settings.json)"` in order to set the `METEOR_SETTINGS` environment variable in your Modulus app.
