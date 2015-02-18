@@ -1,3 +1,6 @@
+**February 16th, 2015**
+- Update README.md to mention usage of `settings.json`.
+
 **February 3rd, 2015**
 - Add [`themeteorchef:bert`](https://atmospherejs.com/themeteorchef/bert) to help us with alerts.
 - Update `/client/layouts/layout-default.html` to include bertAlert template.
