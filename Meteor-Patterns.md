@@ -18,6 +18,7 @@ The following is designed as a reference for beginners. The goal of this referen
 7. Controllers
 8. Methods
 9. Configuration
+10. Common Browser Policy Patterns
 
 ### 1. File Structure (In Progress, ignore for now)
 While Meteor is incredibly flexible, it's important to adopt a sensible file structure in all of your projects. Below is a recommended file structure, along with a few explanations as to _why_ we find that file structure to be handy. Adopt it in your own projects and fork it to your liking!
@@ -156,3 +157,27 @@ Meteor.methods({
 
 #### How do I use settings.json in production?
 Getting access to `settings.json` in production is done by setting an environment variable called `METEOR_SETTINGS`. If you're using Modulus, you can run the command `modulus env set METEOR_SETTINGS "$(cat settings.json)"` in order to set the `METEOR_SETTINGS` environment variable in your Modulus app.
+
+### 10. Common Browser Policy Patterns
+If you keep the `browser-policy` package installed that comes with Base, you'll need to configure a few rules depending on the type of content you have in your application. Because most rules apply to _third-party_ content, we've provided the following list for common settings. **Note**: these are _extremely_ generic and only apply to the _root_ domains for each service. You may need to configure these further, but this should be a helpful start!
+
+```
+// Typekit
+BrowserPolicy.content.allowOriginForAll('use.typekit.net');
+BrowserPolicy.content.allowOriginForAll('p.typekit.net');
+BrowserPolicy.content.allowFontDataUrl('use.typekit.net');
+BrowserPolicy.content.allowFontDataUrl('p.typekit.net');
+
+// Font Awesome
+BrowserPolicy.content.allowOriginForAll('maxcdn.bootstrapcdn.com');
+
+// Stripe
+BrowserPolicy.content.allowOriginForAll('*.stripe.com');
+BrowserPolicy.framing.restrictToOrigin('checkout.stripe.com');
+
+// Mapbox
+BrowserPolicy.content.allowOriginForAll('*.mapbox.com');
+
+// Amazon S3
+BrowserPolicy.content.allowOriginForAll('s3.amazonaws.com');
+```
