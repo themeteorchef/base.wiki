@@ -1,5 +1,5 @@
 ````
-Updated: February 17th, 2015 (Currently Incomplete)
+Updated: March 2nd, 2015 (Currently Incomplete)
 ```
 
 The following is designed as a reference for beginners. The goal of this reference is to showcase patterns for common features in Meteor applications. Keep in mind: **these patterns are _not_ the only way to implement these features**. Rather, these are the patterns that we've used in our own applications that we've found helpful.
@@ -57,7 +57,8 @@ While Meteor is incredibly flexible, it's important to adopt a sensible file str
 --------- collectionName.js
 ------ /update
 --------- collectionName.js
------- stripe.js
+------ /utility
+--------- third-party-name.js
 --- /publications
 ------ collectionName.js
 /public
