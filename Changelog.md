@@ -1,3 +1,16 @@
+**March 2nd, 2015**
+- Add `/server/methods` directory.
+- Add `/insert`, `/read`, `/remove`, `/update`, and `/utility` with examples to `/server/methods`.
+- Add support for `package.json`.
+- Add npm start script for starting Meteor with `settings.json`.
+- Split `settings.json` into two files: `settings-development.json` and `settings-production.json`.
+- Add `npm staging` and `npm production` scripts as an example of deploying Meteor with separate settings files.
+- Add `.gitignore` and prevent commit of `settings-production.json`.
+- Bump Meteor to 1.0.3.2.
+- Update README to reflect bump to 1.0.3.2.
+- Bump `themeteorchef:bert` to 1.0.2.
+- Bump `twbs:bootstrap` to 3.3.2.
+
 **February 16th, 2015**
 - Update README to mention usage of `settings.json`.
 
