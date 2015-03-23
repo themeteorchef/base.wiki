@@ -1,3 +1,7 @@
+**March 23rd, 2015**
+- Update `created` and `rendered` callbacks to use new `onCreated` and `onRendered` syntax.
+- Update Meteor to 1.0.4.2
+
 **March 2nd, 2015**
 - Add `/server/methods` directory.
 - Add `/insert`, `/read`, `/remove`, `/update`, and `/utility` with examples to `/server/methods`.
