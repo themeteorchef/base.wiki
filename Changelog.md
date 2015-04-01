@@ -1,3 +1,6 @@
+**March 31st, 2015**
+- Update Meteor to 1.1 (Windows support!)
+
 **March 23rd, 2015**
 - Swap `cmather:handlebars-server` package for `meteorhacks:ssr` package.
 - Update `created` and `rendered` callbacks to use new `onCreated` and `onRendered` syntax.
