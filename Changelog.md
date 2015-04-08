@@ -1,3 +1,7 @@
+**April 7th, 2015**
+- Update Meteor to 1.1.0.2.
+- Swap `particle4dev:sass` package with `fourseven:scss` to fix Windows dependency error.
+
 **March 31st, 2015**
 - Update Meteor to 1.1 (Windows support!)
 
